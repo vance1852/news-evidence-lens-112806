@@ -1,0 +1,5 @@
+source A at site1 status observed
+source B at site2 status quoted from A
+segment lead requires source B
+bundle lead with source_credit
+publish to web, mini
