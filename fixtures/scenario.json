@@ -22,6 +22,11 @@
       "site": "west",
       "kind": "quoted",
       "ref": "C"
+    },
+    {
+      "id": "E",
+      "site": "north",
+      "kind": "observed"
     }
   ],
   "targets": {
@@ -62,8 +67,24 @@
   ],
   "controls": [
     {
-      "id": "E",
-      "independent": true
+      "id": "brief",
+      "independent": true,
+      "uses": [
+        "E"
+      ],
+      "text": "北站观察到会场开启"
+    }
+  ],
+  "content": [
+    {
+      "id": "lead",
+      "text": "西站据东站现场记录转述",
+      "credit": "西站转述，来源为东站记录"
+    },
+    {
+      "id": "second",
+      "text": "待核实补充",
+      "credit": "西站转述，原始出处暂未核实"
     }
   ]
 }
