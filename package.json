@@ -1,0 +1,13 @@
+{
+  "name": "provenance-wire",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "description": "带出处类型的稿件语言：编译、拼稿与多端发布"
+}
